@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#page1 {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(98, 180, 208);
+}
+
+#page2 {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(49, 127, 153);
+}
+
+#page2 h1 {
+  font-size: 30vw;
+  font-weight: 600;
+  text-transform: uppercase;
+  background-color: rgb(125, 128, 221);
+}
+/* transform: "translate(-100%)", */
+
+#page3 {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(11, 63, 80);
+}
