@@ -1,36 +1,28 @@
-function breakTheText() {
-  var h1 = document.querySelector("h1");
-  var h1Text = h1.innerText;
-  var splittedText = h1Text.split("");
-  var halfSplit = Math.floor(splittedText.length / 2);
+function marqueAnimation() {
+  window.addEventListener("wheel", function (dets) {
+    if (dets.deltaY > 0) {
+      gsap.to("#marque", {
+        transform: "translateX(-200%)",
+        repeat: -1,
+        duration: 4,
+        ease: "none",
+      });
 
-  var clutter = "";
-
-  splittedText.forEach((e, idx) => {
-    if (idx < halfSplit) {
-      clutter += `<span class="a">${e}</span>`;
+      gsap.to("#marque img", {
+        rotate: 180,
+      });
     } else {
-      clutter += `<span class="b">${e}</span>`;
+      gsap.to("#marque", {
+        transform: "translateX(0%)",
+        repeat: -1,
+        duration: 4,
+        ease: "none",
+      });
+      gsap.to("#marque img", {
+        rotate: 0,
+      });
     }
   });
-
-  h1.innerHTML = clutter;
 }
 
-breakTheText();
-
-gsap.from("h1 .a", {
-  y: 80,
-  opacity: 0,
-  duration: 0.6,
-  delay: 0.5,
-  stagger: 0.15,
-});
-
-gsap.from("h1 .b", {
-  y: 80,
-  opacity: 0,
-  duration: 0.6,
-  delay: 0.5,
-  stagger: -0.15,
-});
+marqueAnimation();
