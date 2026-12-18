@@ -14,14 +14,14 @@ body {
 section {
   height: 100%;
   width: 100%;
-  position: relative;
+  position: absolute;
 }
 
 nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 60px 80px;
+  padding: 40px 80px;
 }
 
 .part2 {
@@ -32,17 +32,23 @@ nav {
 }
 
 nav h1 {
-  font-size: 50px;
+  font-size: 30px;
+}
+
+nav h1 i {
+  rotate: 45deg;
+  display: inline-block;
+  font-size: 35px;
 }
 
 nav h4 {
-  font-size: 25px;
+  font-size: 16px;
   font-weight: 500;
 }
 
 nav button {
-  padding: 22px 40px;
-  font-size: 22px;
+  padding: 18px 30px;
+  font-size: 18px;
   background-color: transparent;
   border-radius: 10px;
   font-weight: 600;
